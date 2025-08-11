@@ -1,0 +1,12 @@
+.nav{
+background-color: rgb(28, 28, 29) !important;
+border: 1px solid #dee2e6 !important;
+border-radius: 50px !important;
+margin: 10px 150px !important;
+}
+.nav-item .active{
+     border: 1px solid #0DCAF0 !important;
+  background-color: #0DCAF0 !important;
+    color: white !important;
+    border-radius: 20px !important;
+}

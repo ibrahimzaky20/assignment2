@@ -1,0 +1,16 @@
+<div class="container my-3">
+    <div class="row g-4">
+        
+            @for (meal of seafoodData; track meal.recipe_id) {
+                <div class="col-md-3">              <div class="card" style="width: 18rem;">
+  <img [src]="meal.image_url" class="card-img-top w-100" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">{{meal.title}}</h5>
+    <a [href]="meal.source_url" class="btn btn-primary">Go To Recipe</a>
+  </div>
+</div></div>
+  
+            }
+        
+    </div>
+</div>
